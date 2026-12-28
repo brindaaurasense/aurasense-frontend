@@ -583,7 +583,7 @@ String? getNearestMajorCity(String cityName) {
                         physics: const NeverScrollableScrollPhysics(),
                         crossAxisSpacing: 8,
                         mainAxisSpacing: 8,
-                        childAspectRatio: 1.1,
+                        childAspectRatio: 1.0,
                         children: [
                           _buildTile(
                             context,
@@ -802,6 +802,8 @@ String? getNearestMajorCity(String cityName) {
                   const SizedBox(height: 4),
                   Text(
                     extraMessage,
+                    maxLines: 3,
+                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
                       color: Color(0xFF5DCAA5),
                       fontSize: 9,
