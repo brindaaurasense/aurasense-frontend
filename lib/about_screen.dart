@@ -63,7 +63,7 @@ class AboutScreen extends StatelessWidget {
             ),
             _buildSection(
               'Data Sources',
-              'AuraSense uses data from the World Air Quality Index (WAQI) project, Open-Meteo, and BigDataCloud to bring you accurate, up-to-date information.',
+              'AuraSense uses data from the World Air Quality Index (WAQI) project, OpenWeather, and BigDataCloud to bring you accurate, up-to-date information.',
             ),
             _buildSection(
               'Made With Care',
